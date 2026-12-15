@@ -89,3 +89,6 @@ $(call inherit-product, device/oneplus/sm8550-common/common.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/oneplus/xueying/xueying-vendor.mk)
+
+# OPlus camera and Gallery (xueying and salami only). Sets TARGET_USES_OPLUS_CAMERA.
+$(call inherit-product-if-exists, vendor/oplus/camera-xueying/opluscamera.mk)

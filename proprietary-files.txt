@@ -939,6 +939,7 @@ odm/lib64/libOPAlgoCamFaceRestore.so
 odm/lib64/libOPAlgoCamHybridRaw.so
 odm/lib64/libOPAlgoCamSinglePortrait.so
 odm/lib64/libOplusPDCore.so
+odm/lib64/libOplusSecurity.so
 odm/lib64/libOpo_awb.so
 odm/lib64/libPerfectColor.so
 odm/lib64/libPerfectlyClearCruxOpt.so
@@ -1077,6 +1078,7 @@ odm/lib64/libtrace.so
 odm/lib64/libtriplecam_image_optical_zoom.so
 odm/lib64/libtriplecam_optical_zoom_control.so
 odm/lib64/libtriplecam_video_optical_zoom.so
+odm/lib64/libui.so:odm/lib64/libui_oplus.so
 odm/lib64/libwatermark_photo.so
 odm/lib64/libwrapper_te.so
 odm/lib64/libyuv2.so
